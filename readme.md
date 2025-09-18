@@ -1,18 +1,20 @@
-# 🦠 Covid-Tracker
+# 🦠 Covid-19 Tracker
 
-A simple Covid-19 Tracker project built using [mention technologies you used: HTML, CSS, JavaScript, React, etc.].
+A simple Covid-19 Tracker web application built using **HTML, CSS, and JavaScript**.  
+It fetches real-time Covid-19 data and displays statistics in a clean and user-friendly interface.
 
 ## 🚀 Features
-- Live Covid-19 case updates
+- Live Covid-19 case statistics
 - Search by country
-- Interactive UI
-- Responsive design
+- Responsive design (works on desktop and mobile)
+- Easy to use interface
 
 ## 🛠️ Tech Stack
-- HTML, CSS, JavaScript  
-- [Add frameworks/libraries if used: React, Bootstrap, Chart.js, etc.]  
+- HTML  
+- CSS  
+- JavaScript (Fetch API)  
 
 ## 📂 Project Setup
-1. Clone this repo:
+1. Clone or download this repository:
    ```bash
    git clone https://github.com/yourusername/Covid-Tracker.git
